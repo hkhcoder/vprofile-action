@@ -1,7 +1,7 @@
 name: vprofile actions
 on: workflow_dispatch
 env:
-  AWS_REGION: eu-west-2
+  AWS_REGION: eu-west-1
   ECR_REPOSITORY: gitopsproject
   EKS_CLUSTER: vprofile-eks
 
